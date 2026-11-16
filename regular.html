@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pretest สามเสน ห้องเรียนปกติ</title>
+<style>
+:root{
+  --bg:#f7f5f0; --card:#ffffff; --ink:#1f2430; --sub:#5b6270; --line:#e3e0d8;
+  --accent:#2563eb; --accent-ink:#ffffff; --good:#16803c; --good-bg:#e8f7ee;
+  --bad:#c0392b; --bad-bg:#fdecea; --warn-bg:#fff8e6; --chip:#eef1f6;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#15171c; --card:#1d2027; --ink:#eef0f4; --sub:#a4abb8; --line:#30343d;
+    --accent:#5b8cff; --accent-ink:#0b1020; --good:#5fd48a; --good-bg:#123322;
+    --bad:#ff8a80; --bad-bg:#3a1a17; --warn-bg:#332a12; --chip:#262a33;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15171c; --card:#1d2027; --ink:#eef0f4; --sub:#a4abb8; --line:#30343d;
+  --accent:#5b8cff; --accent-ink:#0b1020; --good:#5fd48a; --good-bg:#123322;
+  --bad:#ff8a80; --bad-bg:#3a1a17; --warn-bg:#332a12; --chip:#262a33;
+}
+*{box-sizing:border-box;}
+body{background:var(--bg); color:var(--ink); font-family:'Sarabun','Segoe UI',system-ui,sans-serif; margin:0; padding-block:20px;}
+.wrap{max-width:760px; margin:0 auto; padding-inline:16px;}
+h1{font-size:1.25rem; margin:0 0 4px;}
+.muted{color:var(--sub); font-size:.92rem;}
+.card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin-bottom:16px;}
+.topbar{position:sticky; top:0; z-index:5; background:var(--bg); padding-bottom:10px; padding-top:4px;}
+.timerbar{display:flex; align-items:center; justify-content:space-between; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 16px;}
+.timer{font-variant-numeric:tabular-nums; font-size:1.15rem; font-weight:700; letter-spacing:.5px;}
+.progress{font-size:.85rem; color:var(--sub);}
+.btn{appearance:none; border:none; border-radius:10px; padding:10px 18px; font-size:.95rem; font-weight:600; cursor:pointer; font-family:inherit;}
+.btn-primary{background:var(--accent); color:var(--accent-ink);}
+.btn-primary:disabled{opacity:.45; cursor:not-allowed;}
+.btn-ghost{background:var(--chip); color:var(--ink);}
+.start-screen{text-align:center; padding:36px 20px;}
+.start-screen h1{font-size:1.4rem; margin-bottom:10px;}
+.meta-grid{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin:18px 0;}
+.meta-chip{background:var(--chip); border-radius:10px; padding:8px 14px; font-size:.85rem;}
+.qnum{display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; border-radius:8px; background:var(--chip); font-weight:700; font-size:.85rem; margin-right:8px; flex:none;}
+.qhead{display:flex; align-items:flex-start; margin-bottom:10px;}
+.qtext{white-space:pre-wrap; line-height:1.65;}
+.frac{display:inline-flex; flex-direction:column; vertical-align:middle; text-align:center; margin:0 3px; font-size:0.92em; line-height:1.15; position:relative; top:0.12em;}
+.fnum{border-bottom:1.4px solid currentColor; padding:0 4px 1px;}
+.fden{padding:1px 4px 0;}
+.section-title{margin:26px 0 12px; font-size:1.05rem; font-weight:700; padding-bottom:8px; border-bottom:2px solid var(--line);}
+.opts{display:flex; flex-direction:column; gap:8px; margin-top:12px;}
+.opt{display:flex; align-items:flex-start; gap:10px; border:1px solid var(--line); border-radius:10px; padding:10px 12px; cursor:pointer;}
+.opt:hover{border-color:var(--accent);}
+.opt input{margin-top:3px;}
+.opt-label{font-weight:700; color:var(--sub); flex:none; width:1.3em;}
+.numwrap{margin-top:12px;}
+.numwrap input{width:100%; max-width:240px; padding:10px 12px; border-radius:10px; border:1px solid var(--line); background:var(--bg); color:var(--ink); font-size:1rem; font-family:inherit;}
+.imgbox{margin:14px 0; text-align:center;}
+.imgbox img{max-width:100%; border-radius:8px; background:#fff; padding:6px;}
+.imgcap{font-size:.8rem; color:var(--sub); margin-top:4px;}
+.imgrow{display:flex; gap:16px; flex-wrap:wrap; justify-content:center;}
+.imgrow .imgbox{flex:1 1 220px; max-width:280px;}
+.opt.correct{border-color:var(--good); background:var(--good-bg);}
+.opt.incorrect{border-color:var(--bad); background:var(--bad-bg);}
+.explain{margin-top:14px; padding:12px 14px; border-radius:10px; background:var(--chip); font-size:.92rem; line-height:1.7; display:none;}
+.explain.show{display:block;}
+.explain b{color:var(--accent);}
+.answer-line{margin-top:10px; font-size:.9rem; padding:8px 12px; border-radius:8px; display:none;}
+.answer-line.show{display:block;}
+.answer-line.good{background:var(--good-bg); color:var(--good);}
+.answer-line.bad{background:var(--bad-bg); color:var(--bad);}
+.summary-card{text-align:center;}
+.summary-score{font-size:2.2rem; font-weight:800; color:var(--accent); margin:6px 0;}
+.summary-grid{display:flex; justify-content:center; gap:18px; flex-wrap:wrap; margin-top:14px;}
+.summary-item{background:var(--chip); border-radius:10px; padding:10px 18px; min-width:110px;}
+.summary-item .n{font-size:1.3rem; font-weight:700;}
+.summary-item .l{font-size:.78rem; color:var(--sub);}
+.modal-overlay{position:fixed; inset:0; background:rgba(0,0,0,.45); display:flex; align-items:center; justify-content:center; padding:20px; z-index:20;}
+.modal{background:var(--card); border-radius:14px; padding:22px; max-width:360px; text-align:center;}
+.modal .btnrow{display:flex; gap:10px; justify-content:center; margin-top:16px;}
+table.datatable{border-collapse:collapse; width:100%; margin:12px 0; font-size:.9rem;}
+table.datatable th, table.datatable td{border:1px solid var(--line); padding:6px 10px; text-align:center;}
+table.datatable th{background:var(--chip);}
+.passage-card{background:var(--chip);}
+.passage-label{font-weight:700; text-decoration:underline; margin-bottom:10px;}
+.passage-text{white-space:pre-wrap; line-height:1.6; font-family:inherit;}
+.directions-note{font-weight:700; text-decoration:underline; margin:24px 4px 10px;}
+.subject-grid{display:flex; flex-direction:column; gap:14px; margin:22px 0;}
+.subject-card{background:var(--chip); border:1px solid var(--line); border-radius:14px; padding:18px 20px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; text-align:left;}
+.subject-name{font-size:1.1rem; font-weight:700;}
+.subject-meta{font-size:.85rem; color:var(--sub); margin-top:2px;}
+.year-grid{display:flex; flex-direction:column; gap:14px; margin:22px 0;}
+.year-card{background:var(--chip); border:1px solid var(--line); border-radius:14px; padding:18px 20px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; text-align:left;}
+.year-name{font-size:1.15rem; font-weight:700;}
+.year-meta{font-size:.85rem; color:var(--sub); margin-top:2px;}
+.backlink{background:none; border:none; color:var(--accent); font-size:.9rem; cursor:pointer; padding:6px 0; font-family:inherit;}
+[hidden]{display:none !important;}
+footer{text-align:center; color:var(--sub); font-size:.8rem; margin-top:30px;}
+
+.trackbar{display:flex; gap:8px; justify-content:center; margin-bottom:14px; flex-wrap:wrap;}
+.trackbar a{padding:8px 14px; border-radius:999px; background:var(--chip); color:var(--ink); text-decoration:none; font-size:.9rem; border:1px solid var(--line);}
+.trackbar a.on{background:var(--accent); color:var(--accent-ink); border-color:var(--accent); font-weight:700;}
+.reviewbar{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:12px;}
+.only-wrong .card.is-right{display:none;}
+.only-wrong .section-title, .only-wrong .passage-card, .only-wrong .directions-note{opacity:.75;}
+.explain table.datatable{background:var(--card);}
+.qtext table.datatable{white-space:normal;}
+.passage-card .passage-label{text-decoration:none;}
+@media (max-width:520px){ .card{padding:14px 14px;} table.datatable{font-size:.8rem;} table.datatable th, table.datatable td{padding:4px 5px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="trackbar"><a href="index.html">ห้องเรียนพิเศษ</a><a class="on" href="regular.html">ห้องเรียนปกติ</a></div>
+
+  <!-- LEVEL 1: YEAR PICKER -->
+  <div id="yearScreen" class="card start-screen">
+    <h1>Pretest สามเสน ห้องเรียนปกติ</h1>
+    <div class="muted" id="yearSubtitle"></div>
+    <div class="year-grid" id="yearGrid"></div>
+    <p class="muted">ข้อสอบ 1 ชุดมี 5 วิชา (คณิตศาสตร์ วิทยาศาสตร์ ภาษาไทย สังคมศึกษา ภาษาอังกฤษ) วิชาละ 100 คะแนน เลือกปี → เลือกชุด → เลือกวิชา จับเวลาแยกทีละวิชา ส่งคำตอบแล้วจะเฉลยพร้อมคำอธิบายละเอียดทุกข้อ</p>
+  </div>
+
+  <!-- LEVEL 1.5: SET PICKER -->
+  <div id="setScreen" class="card start-screen" hidden>
+    <button class="backlink" onclick="goYears()">← กลับไปเลือกปี</button>
+    <h1 id="setScreenTitle">Pretest สามเสน</h1>
+    <div class="muted" id="setScreenSubtitle">เลือกชุดที่ต้องการฝึกทำ</div>
+    <div class="year-grid" id="setGrid"></div>
+  </div>
+
+  <!-- LEVEL 2: SUBJECT PICKER -->
+  <div id="subjectScreen" class="card start-screen" hidden>
+    <button class="backlink" id="subjectBackBtn" onclick="goYears()">← กลับไปเลือกปี</button>
+    <h1 id="subjectScreenTitle">Pretest สามเสน</h1>
+    <div class="muted" id="subjectScreenSubtitle"></div>
+    <div class="subject-grid" id="subjectGrid"></div>
+  </div>
+
+  <!-- PER-SUBJECT START SCREEN -->
+  <div id="startScreen" class="card start-screen" hidden>
+    <h1 id="startTitle">Pretest สามเสน</h1>
+    <div class="muted" id="startSubtitle"></div>
+    <div class="meta-grid" id="startMeta"></div>
+    <p class="muted">ระบบจะจับเวลาตั้งแต่กดเริ่มจนกดส่งคำตอบ ทำให้ครบทุกข้อแล้วกด "ส่งคำตอบ" เพียงครั้งเดียว จากนั้นจะเฉลยพร้อมคำอธิบายละเอียดทุกข้อ</p>
+    <button class="btn btn-primary" onclick="startQuiz()">เริ่มทำข้อสอบ</button>
+    <div style="margin-top:10px;"><button class="btn btn-ghost" onclick="goSubjects()">← กลับไปเลือกวิชา</button></div>
+  </div>
+
+  <!-- QUIZ -->
+  <div id="quizScreen" hidden>
+    <div class="topbar">
+      <div class="timerbar">
+        <div class="progress" id="progressText">ทำแล้ว 0 ข้อ</div>
+        <div class="timer" id="timerDisplay">00:00</div>
+        <button class="btn btn-primary" id="submitBtn" onclick="askSubmit()">ส่งคำตอบ</button>
+      </div>
+    </div>
+    <div id="questionsRoot"></div>
+    <div class="card" id="submitCard" style="text-align:center;">
+      <button class="btn btn-primary" onclick="askSubmit()">ส่งคำตอบ</button>
+    </div>
+  </div>
+
+  <!-- RESULT -->
+  <div id="resultScreen" hidden>
+    <div class="card summary-card">
+      <div class="muted" id="resultSubjectLabel">สรุปผลการทำข้อสอบ</div>
+      <div class="summary-score" id="scoreOutOf100">0/100</div>
+      <div class="muted">คะแนน</div>
+      <div class="summary-grid">
+        <div class="summary-item"><div class="n" id="correctCount">0</div><div class="l">ข้อที่ถูก</div></div>
+        <div class="summary-item"><div class="n" id="timeUsed">00:00</div><div class="l">เวลาที่ใช้</div></div>
+      </div>
+      <div class="reviewbar">
+        <button class="btn btn-ghost" id="wrongToggle" onclick="toggleOnlyWrong()">ดูเฉพาะข้อที่ผิด</button>
+      </div>
+      <div style="margin-top:12px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+        <button class="btn btn-primary" onclick="goSubjects()">เลือกวิชาอื่นในชุดนี้</button>
+        <button class="btn btn-ghost" onclick="goYears()">เลือกปีอื่น</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>ทำเพื่อการฝึกฝนส่วนตัว · โจทย์จากข้อสอบ Pretest สามเสน ห้องเรียนปกติ (จัดโดยสมาคมผู้ปกครองและครูโรงเรียนสามเสนวิทยาลัย) · เฉลยและคำอธิบายจัดทำขึ้นเอง ไม่ใช่เฉลยทางการ</footer>
+</div>
+
+<div class="modal-overlay" id="confirmModal" hidden>
+  <div class="modal">
+    <div id="confirmText" style="margin-bottom:6px; font-weight:600;">ยืนยันส่งคำตอบ?</div>
+    <div class="muted" id="confirmSub"></div>
+    <div class="btnrow">
+      <button class="btn btn-ghost" onclick="closeModal()">กลับไปทำต่อ</button>
+      <button class="btn btn-primary" onclick="doSubmit()">ยืนยันส่ง</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* Data registry. Each regular/data/<set>.js file fills REGQ with question arrays
+   and pushes one entry into REG_SETS. Keys are prefixed "r" (r2569a_math ...) so
+   they never collide with the special-class keys in index.html (math2569 ...),
+   which lets both tracks be merged into one page later by loading the same files. */
+window.REGQ = {};
+window.REG_SETS = [];
+</script>
+<script src="regular/data/r2569a.js"></script>
+<script src="regular/data/r2569b.js"></script>
+<script src="regular/data/r2568a.js"></script>
+<script src="regular/data/r2568b.js"></script>
+<script src="regular/data/r2567a.js"></script>
+<script src="regular/data/r2567b.js"></script>
+<script src="regular/data/r2566a.js"></script>
+<script src="regular/data/r2566b.js"></script>
+<script src="regular/data/r2565.js"></script>
+<script src="regular/data/r2564a.js"></script>
+<script src="regular/data/r2564b.js"></script>
+<script>
+const SUBJECT_META = {
+  math:{label:'คณิตศาสตร์', order:1},
+  sci:{label:'วิทยาศาสตร์', order:2},
+  thai:{label:'ภาษาไทย', order:3},
+  soc:{label:'สังคมศึกษา', order:4},
+  eng:{label:'ภาษาอังกฤษ', order:5}
+};
+
+/* ---------- text rendering ---------- */
+const FS='\uE000', FM='\uE001', FE='\uE002';
+function F(n,d){ return FS+n+FM+d+FE; }
+function escapeHtml(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function autoFracWide(raw){
+  let s = raw.replace(/(\d+)\s+(\d+(?:,\d{3})*)\/(\d+(?:,\d{3})*)(?!\d)/g, (m,w,n,d)=> w+F(n,d));
+  let changed=true, guard=0;
+  while(changed && guard<50){
+    changed=false; guard++;
+    s = s.replace(/(\([^()\/]+\)|[A-Za-z0-9,]+)\/(\([^()\/]+\)|[A-Za-z0-9,]+)/g, (m,l,r)=>{
+      changed=true;
+      const L = l[0]==='(' ? l.slice(1,-1) : l;
+      const R = r[0]==='(' ? r.slice(1,-1) : r;
+      return F(L,R);
+    });
+  }
+  return s;
+}
+function sentinelsToHtml(s){
+  let guard=0;
+  const re = new RegExp(FS+'([^'+FS+FM+FE+']*)'+FM+'([^'+FS+FM+FE+']*)'+FE,'g');
+  while(s.indexOf(FS)!==-1 && guard<50){
+    guard++;
+    s = s.replace(re, (m,n,d)=>'<span class="frac"><span class="fnum">'+n+'</span><span class="fden">'+d+'</span></span>');
+  }
+  return s;
+}
+function allowTags(s){
+  return s.replace(/&lt;(\/?)(b|u|i|br)&gt;/g, '<$1$2>');
+}
+function rt(s, wide){
+  const f = wide ? autoFracWide(s) : s;
+  return allowTags(sentinelsToHtml(escapeHtml(f)));
+}
+function richText(s, wide){
+  return s.split(/(<table[\s\S]*?<\/table>)/).map(p => p.startsWith('<table') ? p : rt(p, wide)).join('');
+}
+function explainHtml(s, wide){
+  return s.split(/(<table[\s\S]*?<\/table>)/).map(p => p.startsWith('<table') ? p : rt(p, wide).replace(/\n/g,'<br>')).join('');
+}
+
+/* ---------- build year/set/subject structure from REG_SETS ---------- */
+const SUBJECTS = {};
+const YEARS_META = [];
+REG_SETS.forEach(st=>{
+  st.subjectKeys = [];
+  st.subjects.forEach(sb=>{
+    const key = st.key+'_'+sb.code;
+    const qs = REGQ[key] || [];
+    const first = qs.length ? qs[0].n : 0, last = qs.length ? qs[qs.length-1].n : 0;
+    SUBJECTS[key] = { key, code:sb.code, label:SUBJECT_META[sb.code].label, questions:qs, totalQ:qs.length,
+      subtitle:'วิชา'+SUBJECT_META[sb.code].label+' · ห้องเรียนปกติ · '+st.label+' · ปีการศึกษา '+st.year,
+      metaChips:[qs.length+' ข้อ (ข้อ '+first+'-'+last+')','คะแนนเต็ม 100','เลือกตอบ 4 ตัวเลือก'].concat(sb.chips||[]) };
+    st.subjectKeys.push(key);
+  });
+  let y = YEARS_META.find(x=>x.year===st.year);
+  if(!y){ y = {year:st.year, label:'ปีการศึกษา '+st.year, sets:[]}; YEARS_META.push(y); }
+  y.sets.push(st);
+});
+YEARS_META.sort((a,b)=> b.year.localeCompare(a.year));
+YEARS_META.forEach(y=> y.sets.sort((a,b)=> (a.order||0)-(b.order||0)));
+
+let CURRENT=null, CURRENT_YEAR=null, CURRENT_SET=null;
+let startTime=null, timerInterval=null, submitted=false;
+
+function fmtTime(sec){
+  const m=Math.floor(sec/60).toString().padStart(2,'0');
+  const s=Math.floor(sec%60).toString().padStart(2,'0');
+  return m+':'+s;
+}
+function show(id){ ['yearScreen','setScreen','subjectScreen','startScreen','quizScreen','resultScreen'].forEach(x=>document.getElementById(x).hidden = (x!==id)); window.scrollTo({top:0}); }
+
+function renderYears(){
+  const total = REG_SETS.length;
+  document.getElementById('yearSubtitle').textContent = 'รวมข้อสอบ '+total+' ชุด · เลือกปีที่ต้องการฝึกทำ';
+  document.getElementById('yearGrid').innerHTML = YEARS_META.map(y=>{
+    const meta = y.sets.length+' ชุด · '+y.sets.map(s=>s.label).join(', ');
+    return '<div class="year-card"><div><div class="year-name">'+y.label+'</div><div class="year-meta">'+meta+'</div></div><button class="btn btn-primary" onclick="chooseYear(\''+y.year+'\')">เลือกปีนี้</button></div>';
+  }).join('');
+}
+function chooseYear(year){
+  CURRENT_YEAR = YEARS_META.find(y=>y.year===year);
+  if(CURRENT_YEAR.sets.length===1){ CURRENT_SET = CURRENT_YEAR.sets[0]; showSubjectScreen(); return; }
+  document.getElementById('setScreenTitle').textContent = 'Pretest สามเสน ห้องเรียนปกติ '+CURRENT_YEAR.label;
+  renderSetGrid(); show('setScreen');
+}
+function renderSetGrid(){
+  document.getElementById('setGrid').innerHTML = CURRENT_YEAR.sets.map(st=>
+    '<div class="year-card"><div><div class="year-name">'+st.label+'</div><div class="year-meta">'+(st.date||'')+'</div></div><button class="btn btn-primary" onclick="chooseSet(\''+st.key+'\')">เลือกชุดนี้</button></div>'
+  ).join('');
+}
+function chooseSet(k){ CURRENT_SET = CURRENT_YEAR.sets.find(s=>s.key===k); showSubjectScreen(); }
+function showSubjectScreen(){
+  document.getElementById('subjectScreenTitle').textContent = 'Pretest สามเสน '+CURRENT_YEAR.label+' · '+CURRENT_SET.label;
+  document.getElementById('subjectScreenSubtitle').textContent = 'ห้องเรียนปกติ · '+(CURRENT_SET.date||'')+' · เลือกวิชาที่ต้องการฝึกทำ';
+  const multi = CURRENT_YEAR.sets.length>1;
+  const back = document.getElementById('subjectBackBtn');
+  back.textContent = multi ? '← กลับไปเลือกชุด' : '← กลับไปเลือกปี';
+  back.onclick = multi ? backToSets : goYears;
+  document.getElementById('subjectGrid').innerHTML = CURRENT_SET.subjectKeys.map(k=>{
+    const s=SUBJECTS[k];
+    return '<div class="subject-card"><div><div class="subject-name">'+s.label+'</div><div class="subject-meta">'+s.totalQ+' ข้อ · คะแนนเต็ม 100</div></div><button class="btn btn-primary" onclick="chooseSubject(\''+k+'\')">เลือกวิชานี้</button></div>';
+  }).join('');
+  show('subjectScreen');
+}
+function backToSets(){ renderSetGrid(); show('setScreen'); }
+function chooseSubject(key){
+  CURRENT = SUBJECTS[key]; submitted=false;
+  document.getElementById('startTitle').textContent = 'Pretest สามเสน '+CURRENT_YEAR.label;
+  document.getElementById('startSubtitle').textContent = CURRENT.subtitle;
+  document.getElementById('startMeta').innerHTML = CURRENT.metaChips.map(c=>'<div class="meta-chip">'+c+'</div>').join('');
+  show('startScreen');
+}
+function resetQuizChrome(){
+  clearInterval(timerInterval); submitted=false;
+  document.querySelector('.topbar').hidden=false;
+  document.getElementById('submitCard').hidden=false;
+  document.getElementById('questionsRoot').classList.remove('only-wrong');
+  document.getElementById('questionsRoot').innerHTML='';
+}
+function goSubjects(){ resetQuizChrome(); showSubjectScreen(); }
+function goYears(){ resetQuizChrome(); show('yearScreen'); }
+
+function startQuiz(){
+  renderQuestions(); show('quizScreen');
+  startTime=Date.now(); timerInterval=setInterval(updateTimer,250); updateProgress();
+}
+function updateTimer(){ document.getElementById('timerDisplay').textContent = fmtTime((Date.now()-startTime)/1000); }
+
+function imgRow(list, n){
+  let h='<div class="imgrow">';
+  list.forEach(img=>{ h+='<div class="imgbox"><img src="'+img.src+'" alt="รูปประกอบข้อ '+n+'" loading="lazy">'+(img.caption?'<div class="imgcap">'+img.caption+'</div>':'')+'</div>'; });
+  return h+'</div>';
+}
+function renderQuestions(){
+  const wide = CURRENT.code==='math';
+  let html='';
+  CURRENT.questions.forEach(q=>{
+    if(q.pre) html += q.pre;
+    html += '<div class="card" id="qcard-'+q.n+'">';
+    html += '<div class="qhead"><span class="qnum">'+q.n+'</span><div class="qtext">'+richText(q.text, wide)+'</div></div>';
+    if(q.images) html += imgRow(q.images, q.n);
+    html += '<div class="opts">';
+    q.options.forEach((opt,i)=>{
+      html += '<label class="opt" id="opt-'+q.n+'-'+i+'"><input type="radio" name="q'+q.n+'" value="'+i+'" onchange="updateProgress()"><span class="opt-label">'+(i+1)+'.</span><span class="qtext">'+richText(opt, wide)+'</span></label>';
+    });
+    html += '</div>';
+    html += '<div class="answer-line" id="answerline-'+q.n+'"></div>';
+    html += '<div class="explain" id="explain-'+q.n+'"><b>เฉลยและคำอธิบาย</b><br>'+explainHtml(q.explain, wide)+'</div>';
+    html += '</div>';
+  });
+  document.getElementById('questionsRoot').innerHTML = html;
+}
+function getAnswered(){ return CURRENT.questions.filter(q=>document.querySelector('input[name="q'+q.n+'"]:checked')).length; }
+function updateProgress(){ document.getElementById('progressText').textContent = 'ทำแล้ว '+getAnswered()+'/'+CURRENT.totalQ+' ข้อ'; }
+function askSubmit(){
+  if(submitted) return;
+  const c=getAnswered();
+  document.getElementById('confirmSub').textContent = c<CURRENT.totalQ ? ('ตอนนี้ทำไปแล้ว '+c+'/'+CURRENT.totalQ+' ข้อ ยังไม่ครบ ต้องการส่งเลยหรือไม่') : 'ทำครบทุกข้อแล้ว พร้อมส่งคำตอบ';
+  document.getElementById('confirmModal').hidden=false;
+}
+function closeModal(){ document.getElementById('confirmModal').hidden=true; }
+function doSubmit(){
+  closeModal(); if(submitted) return; submitted=true; clearInterval(timerInterval);
+  const totalSec=(Date.now()-startTime)/1000;
+  let correctCount=0;
+  CURRENT.questions.forEach(q=>{
+    const sel=document.querySelector('input[name="q'+q.n+'"]:checked');
+    const v = sel ? parseInt(sel.value) : null;
+    q.options.forEach((o,i)=>{
+      const el=document.getElementById('opt-'+q.n+'-'+i);
+      el.querySelector('input').disabled=true;
+      const okOpt = i===q.correct || (q.accept && q.accept.indexOf(i)!==-1);
+      if(okOpt) el.classList.add('correct'); else if(v===i) el.classList.add('incorrect');
+    });
+    const ok = v!==null && (v===q.correct || (q.accept && q.accept.indexOf(v)!==-1)); if(ok) correctCount++;
+    const keyTxt = q.accept ? ('ข้อ '+[q.correct].concat(q.accept).map(x=>x+1).sort().join(' หรือ ข้อ ')) : ('ข้อ '+(q.correct+1));
+    document.getElementById('qcard-'+q.n).classList.add(ok?'is-right':'is-wrong');
+    const line=document.getElementById('answerline-'+q.n);
+    line.classList.add('show', ok?'good':'bad');
+    line.textContent = v===null ? ('ไม่ได้ตอบ · เฉลย: '+keyTxt) : ok ? 'ตอบถูกต้อง ✓' : ('ตอบผิด (เลือกข้อ '+(v+1)+') · เฉลย: '+keyTxt);
+    document.getElementById('explain-'+q.n).classList.add('show');
+  });
+  const score = correctCount/CURRENT.totalQ*100;
+  document.getElementById('resultSubjectLabel').textContent = 'สรุปผลการทำข้อสอบ · วิชา'+CURRENT.label+' · '+CURRENT_SET.label+' · '+CURRENT_YEAR.label;
+  document.getElementById('scoreOutOf100').textContent = (Math.round(score*10)/10)+'/100';
+  document.getElementById('correctCount').textContent = correctCount+'/'+CURRENT.totalQ;
+  document.getElementById('timeUsed').textContent = fmtTime(totalSec);
+  document.getElementById('wrongToggle').textContent='ดูเฉพาะข้อที่ผิด';
+  document.querySelector('.topbar').hidden=true;
+  document.getElementById('submitCard').hidden=true;
+  const rs=document.getElementById('resultScreen'); rs.hidden=false;
+  document.getElementById('quizScreen').before(rs);
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+function toggleOnlyWrong(){
+  const r=document.getElementById('questionsRoot');
+  r.classList.toggle('only-wrong');
+  document.getElementById('wrongToggle').textContent = r.classList.contains('only-wrong') ? 'แสดงทุกข้อ' : 'ดูเฉพาะข้อที่ผิด';
+}
+renderYears();
+</script>
+</body>
+</html>

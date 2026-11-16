@@ -94,10 +94,15 @@ table.datatable th{background:var(--chip);}
 .backlink{background:none; border:none; color:var(--accent); font-size:.9rem; cursor:pointer; padding:6px 0; font-family:inherit;}
 [hidden]{display:none !important;}
 footer{text-align:center; color:var(--sub); font-size:.8rem; margin-top:30px;}
+.trackbar{display:flex; gap:8px; justify-content:center; margin-bottom:14px; flex-wrap:wrap;}
+.trackbar a{padding:8px 14px; border-radius:999px; background:var(--chip); color:var(--ink); text-decoration:none; font-size:.9rem; border:1px solid var(--line);}
+.trackbar a.on{background:var(--accent); color:var(--accent-ink); border-color:var(--accent); font-weight:700;}
 </style>
 </head>
 <body>
 <div class="wrap">
+
+  <div class="trackbar"><a class="on" href="index.html">ห้องเรียนพิเศษ</a><a href="regular.html">ห้องเรียนปกติ</a></div>
 
   <!-- LEVEL 1: YEAR PICKER -->
   <div id="yearScreen" class="card start-screen">

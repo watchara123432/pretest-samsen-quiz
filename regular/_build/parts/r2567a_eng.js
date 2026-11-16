@@ -1,0 +1,108 @@
+REGQ.r2567a_eng = [
+{n:96, type:'mc', pre:"<div class=\"directions-note\">Directions: Choose the best alternative to complete the sentence.</div>",
+  text:"He usually ___________ going for a jog in the park after work, but this week, he is instead cycling on the stationary bike at home, and also ___________ his favorite TV series.",
+  options:["enjoys / watches","enjoys / watching","is enjoying / watches","is enjoying / watching"], correct:1,
+  explain:"<b>ช่องที่ 1: enjoys</b>\nมีคำว่า <b>usually</b> (โดยปกติ) บอก<b>กิจวัตร</b> → Present Simple ประธาน He เอกพจน์ → enjoys\n\n<b>ช่องที่ 2: watching</b>\nประโยคหลัง \"he <b>is</b> instead <b>cycling</b> ... and also <b>watching</b>\" ใช้ is ตัวเดียวกัน คู่กับ cycling ด้วยคำว่า and → ต้องเป็น <b>V-ing</b> เหมือน cycling (Present Continuous บอกสิ่งที่ทำช่วงสัปดาห์นี้)\n\nคำตอบคือ <b>ข้อ 2</b>\n\n<b>หลักคู่ขนาน (parallel structure):</b> คำที่เชื่อมด้วย and ต้องมีรูปแบบเดียวกัน"},
+
+{n:97, type:'mc', text:"I ___________ my keys - can you help me look for them?",
+  options:["lose","lost","had lost","have lost"], correct:3,
+  explain:"กุญแจหายไปแล้ว และ<b>ผลยังคงอยู่ถึงตอนนี้</b> (ตอนนี้ยังหาไม่เจอ จึงขอให้ช่วยหา) → ใช้ <b>Present Perfect</b> \"I <b>have lost</b> my keys\"\n\n• lose (Present Simple) ใช้กับนิสัยหรือความจริงทั่วไป\n• lost (Past Simple) ใช้เมื่อเน้นเวลาในอดีต เช่น I lost my keys yesterday\n• had lost (Past Perfect) ใช้กับเหตุการณ์ที่เกิดก่อนอีกเหตุการณ์ในอดีต\n\nคำตอบคือ <b>ข้อ 4</b>\n\n<b>จำไว้:</b> Present Perfect ใช้กับการกระทำในอดีตที่ยังมีผลถึงปัจจุบัน"},
+
+{n:98, type:'mc', text:"When Chinese people meet others, they always ________. Also, they smile all the time. Chinese people are rarely moody if they ________ with others.",
+  options:["bow / don't agree","bow / won't agree","will bow / won't agree","will bow / don't agree"], correct:0,
+  explain:"ข้อความพูดถึง<b>ธรรมเนียม/นิสัยทั่วไป</b> (always, all the time, rarely) → ใช้ <b>Present Simple</b>\n\n<b>ช่องที่ 1:</b> \"When ... meet others, they always <b>bow</b>\" ✓\n<b>ช่องที่ 2:</b> หลัง <b>if</b> ใน Zero Conditional ใช้ Present Simple และ<b>ห้ามใช้ will</b> → \"if they <b>don't agree</b> with others\"\n\nคำตอบคือ <b>ข้อ 1</b>"},
+
+{n:99, type:'mc', text:"A: Could you read this letter for me?\nB: Of course, I ___________ it now.",
+  options:["'m reading","'ll read","read","'m going to read"], correct:1,
+  explain:"B <b>ตัดสินใจทันที</b>ขณะพูดว่าจะช่วยอ่านให้ (ตอบรับคำขอ) → ใช้ <b>will</b> \"I<b>'ll read</b> it now.\"\n\n• 'm reading = กำลังอ่านอยู่ (แต่ยังไม่ได้เริ่มอ่าน)\n• 'm going to read = ใช้กับแผนที่ตั้งใจไว้ก่อน ไม่ใช่การตอบรับคำขอทันที\n\nคำตอบคือ <b>ข้อ 2</b>"},
+
+{n:100, type:'mc', text:"In my view, I'm usually ________ by vampire movies, but I find the Twilight movie ________. There is the love element as well as all the thrilling stuff.",
+  options:["bored / fascinating","boring / fascinating","interested / entertained","interesting / entertaining"], correct:0,
+  explain:"<b>หลัก -ed / -ing</b>\n• <b>-ed</b> = ความรู้สึกของคน → I'm <b>bored</b> by... (ฉันรู้สึกเบื่อ)\n• <b>-ing</b> = ลักษณะของสิ่งที่ทำให้รู้สึก → find the movie <b>fascinating</b> (หนังน่าหลงใหล)\n\nคำว่า <b>but</b> บอกว่าสองช่องต้อง<b>ตรงข้ามกัน</b>: ปกติเบื่อหนังแวมไพร์ แต่เรื่อง Twilight น่าสนใจ\n\n<b>ข้อ 3, 4:</b> interested–entertained / interesting–entertaining ความหมายไปทางเดียวกัน ไม่ขัดแย้งกับ but และ \"find the movie entertained\" ผิดรูป\n<b>ข้อ 2:</b> \"I'm boring\" แปลว่า ฉันเป็นคนน่าเบื่อ ผิดความหมาย\n\nคำตอบคือ <b>ข้อ 1</b>"},
+
+{n:101, type:'mc', text:"Sonia and Peter's car ___________, so they have to have it repaired. A car repair cost in the UK ___________. They can't afford it.",
+  options:["isn't working / is costly","haven't broken down / cost a lot","doesn't work / doesn't cost much","doesn't break down / costs too much"], correct:0,
+  explain:"<b>ช่องที่ 1:</b> รถต้องซ่อม แสดงว่ารถ<b>เสียอยู่ตอนนี้</b> → \"isn't working\" (ไม่ทำงาน) ✓\n(haven't broken down / doesn't break down แปลว่า ไม่เสีย ขัดกับการต้องซ่อม และ haven't ใช้กับประธานเอกพจน์ car ไม่ได้)\n\n<b>ช่องที่ 2:</b> \"They can't afford it.\" (จ่ายไม่ไหว) → ค่าซ่อม<b>แพง</b> → \"<b>is costly</b>\" ✓\n(doesn't cost much = ไม่แพง ขัดกัน)\n\nคำตอบคือ <b>ข้อ 1</b>"},
+
+{n:102, type:'mc', text:"Quentin Tarantino, ___________ director, had difficulties with reading and writing. He left school when he was 15 and went ___________ in a cinema.",
+  options:["a film famous American / work","an American famous film / working","a famous American film / to work","an American film famous / to worked"], correct:2,
+  explain:"<b>ช่องที่ 1: ลำดับคำคุณศัพท์หน้าคำนาม</b>\nลำดับคือ <b>ความคิดเห็น/ลักษณะ → สัญชาติ → ประเภท (นามขยาย) → คำนามหลัก</b>\n<b>a famous</b> (มีชื่อเสียง) <b>American</b> (สัญชาติ) <b>film</b> (ประเภท) <b>director</b> ✓\n\n<b>ช่องที่ 2:</b> \"went <b>to work</b> in a cinema\" = ไปทำงานในโรงภาพยนตร์ (go + to + V1 บอกจุดประสงค์)\n• went working ไม่ใช้ในความหมายนี้\n• to worked ผิด (หลัง to ต้องเป็น V1)\n\nคำตอบคือ <b>ข้อ 3</b>"},
+
+{n:103, type:'mc', text:"Nowadays, people ___________ get stuck in a traffic jam. Our cars are faster but the traffic is ___________. We spend more time sitting in our cars.",
+  options:["hardly / worst","usually / worse","sometimes / worser","always / badder"], correct:1,
+  explain:"<b>ช่องที่ 1:</b> \"We spend more time sitting in our cars.\" แสดงว่าติดรถบ่อย → <b>usually</b> (hardly = แทบไม่ ขัดกับความหมาย)\n\n<b>ช่องที่ 2:</b> เปรียบเทียบกับอดีต (cars are faster but traffic is ___) → ขั้นกว่าของ bad คือ <b>worse</b>\n• bad – worse – worst (รูปไม่ปกติ)\n• \"worser\" และ \"badder\" ไม่มีในภาษาอังกฤษมาตรฐาน\n• worst เป็นขั้นสูงสุด ต้องมี the\n\nคำตอบคือ <b>ข้อ 2</b>"},
+
+{n:104, type:'mc', text:"The company encourages employees to do ___________ work and support ___________ organizations as a part of their commitment to social responsibility.",
+  options:["voluntary / charity","dependable / ideal","demanding / ideal","charity / dependable"], correct:0,
+  explain:"<b>คำศัพท์</b>\n• <b>voluntary work</b> = งานอาสาสมัคร\n• <b>charity organizations</b> = องค์กรการกุศล\n• dependable = ไว้ใจได้, ideal = ดีเลิศ, demanding = ต้องใช้ความพยายามมาก\n\nบริบทคือ <b>ความรับผิดชอบต่อสังคม (social responsibility)</b> → ส่งเสริมให้พนักงานทำงานอาสาและสนับสนุนองค์กรการกุศล\n\nคำตอบคือ <b>ข้อ 1</b>"},
+
+{n:105, type:'mc', text:"Amy: I heard the school's talent show is going to ___________ next week. Are you participating?\nBen: Yes, I am! I'll be performing a magic trick. I've been practicing for weeks.\nAmy: Wow. That sounds exciting.",
+  options:["take over","take part","take place","take a look"], correct:2,
+  explain:"<b>Phrasal verbs กับ take</b>\n• take over = เข้ายึด/รับช่วงต่อ\n• take part (in) = เข้าร่วม (ประธานต้องเป็นคน)\n• <b>take place</b> = <b>จัดขึ้น/เกิดขึ้น</b> ✓\n• take a look = ดู\n\n\"the talent show is going to <b>take place</b> next week\" = การแสดงความสามารถจะจัดขึ้นสัปดาห์หน้า\n\nคำตอบคือ <b>ข้อ 3</b>"},
+
+{n:106, type:'mc', text:"Lisa was feeling ________ after practicing for her solo concert next month. That has given her an ________!",
+  options:["needy / island","exhausted / appetite","drained / equipment","painful / opportunity"], correct:1,
+  explain:"<b>คำศัพท์</b>\n• <b>exhausted</b> = เหนื่อยมาก\n• <b>appetite</b> = ความอยากอาหาร → \"give someone an appetite\" = ทำให้หิว\n\nซ้อมหนักจนเหนื่อย แล้วก็เลยหิว → exhausted / appetite ✓\n\n<b>ข้ออื่น</b>\n• needy (ขัดสน) / island (เกาะ) – ไม่เข้ากัน\n• drained (หมดแรง) / equipment – \"an equipment\" ผิด (นับไม่ได้)\n• painful ใช้กับสิ่งที่ทำให้เจ็บ ไม่ใช่ความรู้สึกของคน (Lisa was feeling painful ✗)\n\nคำตอบคือ <b>ข้อ 2</b>"},
+
+{n:107, type:'mc', text:"Your responsibilities for this job will be to meet _________ and show them the museum.",
+  options:["visitors","explorers","outsiders","companies"], correct:0,
+  explain:"งานในพิพิธภัณฑ์ที่ต้อง \"พบและพาชมพิพิธภัณฑ์\" → ผู้ที่มาชมคือ <b>visitors</b> (ผู้เยี่ยมชม)\n\n• explorers = นักสำรวจ\n• outsiders = คนนอก\n• companies = บริษัท (show them the museum ไม่เหมาะ)\n\nคำตอบคือ <b>ข้อ 1</b>"},
+
+{n:108, type:'mc', text:"Anna and Alex are planning their weekend. Anna makes a suggestion to play a sport at the park together. She says, \"______________\"",
+  options:["I'm sure you'll like to play tennis at the park.","Why don't we go to the park and play tennis?","I think you should go to the park and play tennis.","Don't you think that playing tennis at the park is a good idea?"], correct:1,
+  explain:"Anna ต้องการ<b>ชวน</b>ให้ไปเล่นกีฬา<b>ด้วยกัน (together)</b>\n\n<b>ข้อ 2:</b> \"<b>Why don't we</b> go to the park and play tennis?\" = ทำไมเราไม่ไป...กันล่ะ (ชวนทำด้วยกัน) ✓\n<b>ข้อ 1:</b> เป็นการคาดเดาว่าอีกฝ่ายจะชอบ ไม่ใช่การชวน\n<b>ข้อ 3:</b> \"you should\" = แนะนำให้<b>อีกฝ่ายไปคนเดียว</b> ไม่ได้ไปด้วยกัน\n<b>ข้อ 4:</b> ถามความเห็น ไม่ได้ชวนตรง ๆ\n\nคำตอบคือ <b>ข้อ 2</b>\n\n<b>สำนวนชวนทำด้วยกัน:</b> Why don't we...? / Let's... / How about + V-ing? / Shall we...?"},
+
+{n:109, type:'mc', text:"Karen's suitcase looks heavy. Mark, Karen's boyfriend, wants to help her. He says, \"______________\"",
+  options:["Let me take your suitcase.","I'd love to carry your suitcase.","Can you help me with this suitcase?","Would you mind if I take your suitcase?"], correct:0,
+  explain:"Mark ต้องการ<b>เสนอตัวช่วย</b> (offer)\n\n<b>ข้อ 1:</b> \"<b>Let me</b> take your suitcase.\" = ให้ผมถือกระเป๋าให้นะ → การเสนอความช่วยเหลือที่เป็นธรรมชาติที่สุด ✓\n<b>ข้อ 2:</b> \"I'd love to...\" ใช้ตอบรับคำเชิญ ไม่ใช่การเสนอตัว\n<b>ข้อ 3:</b> เป็นการ<b>ขอให้อีกฝ่ายช่วย</b> กลับด้าน\n<b>ข้อ 4:</b> ไวยากรณ์ที่ถูกคือ \"Would you mind if I <b>took</b>...\" และสำนวนนี้ใช้ขออนุญาตมากกว่าเสนอความช่วยเหลือ\n\nคำตอบคือ <b>ข้อ 1</b>"},
+
+{n:110, type:'mc', pre:"<div class=\"directions-note\">For Items 110 – 111</div><div class=\"card passage-card\"><div class=\"passage-text\">Jack: What are you doing after school? _______(110)_______\nCraig: Mmm. Not really, I haven't got a lot of money.\nJack: Too bad. There's a new Korean restaurant in town that I want to try it out.\nCraig: _______(111)_______\nJack: Why don't we get a takeaway instead? It's Tuesday today and the KFC restaurant has a special offer. It won't be expensive.\nCraig: Good idea. I'll call the restaurant!</div></div>",
+  text:"ช่องที่ (110)",
+  options:["Do you usually eat out for dinner?","Do you fancy going out for dinner?","How often do you eat out for dinner?","How about cooking dinner ourselves?"], correct:1,
+  explain:"<b>ดูคำตอบของ Craig:</b> \"Not really, I haven't got a lot of money.\" = ไม่ค่อยอยาก เพราะไม่ค่อยมีเงิน\n→ Jack ต้อง<b>ชวนไปทำอะไรที่ใช้เงิน</b>หลังเลิกเรียน\n\n<b>ข้อ 2:</b> \"Do you <b>fancy</b> going out for dinner?\" = อยากออกไปกินข้าวเย็นข้างนอกไหม (fancy = อยาก) → ตอบ Not really ได้ ✓\n<b>ข้อ 1:</b> ถามนิสัย ไม่เข้ากับ \"What are you doing after school?\"\n<b>ข้อ 3:</b> How often ต้องตอบความถี่ ตอบ Not really ไม่ได้\n<b>ข้อ 4:</b> ทำอาหารเองไม่ต้องใช้เงินมาก เหตุผลไม่เข้ากัน\n\nคำตอบคือ <b>ข้อ 2</b>"},
+
+{n:111, type:'mc', text:"ช่องที่ (111)",
+  options:["I'm not sick of Korean food.","I think Korean food is cheap.","I'm not really into Korean food.","I might be interested in Korean dish."], correct:2,
+  explain:"<b>ดูประโยคถัดไป:</b> Jack เสนอ \"Why don't we get a takeaway <b>instead</b>?\" (ซื้อกลับมากิน<b>แทน</b>) แสดงว่า Craig <b>ไม่อยาก</b>ไปร้านเกาหลี\n\n<b>ข้อ 3:</b> \"I'm <b>not really into</b> Korean food.\" = ฉันไม่ค่อยชอบอาหารเกาหลี → Jack จึงเสนอทางเลือกอื่น ✓\n<b>ข้อ 1:</b> \"ฉันไม่ได้เบื่ออาหารเกาหลี\" → แปลว่ายังกินได้ ไม่ต้องหาทางเลือกอื่น\n<b>ข้อ 2:</b> \"อาหารเกาหลีถูก\" → ขัดกับที่ Jack ต้องหาตัวเลือกที่ไม่แพง\n<b>ข้อ 4:</b> แสดงความสนใจ ไม่ใช่ปฏิเสธ\n\nคำตอบคือ <b>ข้อ 3</b>\n\n<b>สำนวน:</b> be into something = ชอบ, be sick of = เบื่อ"},
+
+{n:112, type:'mc', pre:"<div class=\"directions-note\">Directions: Read the following passages or information and then choose the best answer.\nFor Items 112 – 113</div><div class=\"card passage-card\"><div class=\"passage-text\">        Social media, magazines and shop windows bombard people daily with things to buy, and British consumers are buying more clothes and shoes than ever before. Online shopping means it is easy for customers to buy without thinking, while major brands offer such cheap clothes that they can be treated like disposable items – worn two or three times and then thrown away.\n        In Britain, the average person spends more than £1,000 on new clothes a year, which is around four per cent of their income. That might not sound like much, but that figure hides two far more worrying trends for society and for the environment. First, a lot of that consumer spending is via credit cards. British people currently owe approximately £670 per adult to credit card companies. That's 66 per cent of the average wardrobe budget. Also, not only are people spending money they don't have, they're using it to buy things they don't need. Britain throws away 300,000 tons of clothing a year, most of which goes into landfill sites.</div></div>",
+  text:"Which of the following is CORRECT?",
+  options:["People buy clothes because they want to throw them away.","A lot of clothes donated to charity can be reused and end up in landfill site.","The writer thinks it is worrying that people spend money on things they do not need.","The amount the average person spending on new clothes is one quarter of their income."], correct:2,
+  explain:"<b>ตรวจกับเนื้อเรื่อง</b>\n<b>ข้อ 1:</b> ผิด คนซื้อเพราะถูกกระตุ้นและเสื้อผ้าราคาถูก ไม่ได้ซื้อ<b>เพื่อ</b>ทิ้ง\n<b>ข้อ 2:</b> ผิด เรื่องไม่ได้พูดถึงการบริจาคให้องค์กรการกุศล\n<b>ข้อ 3:</b> ถูก \"two far more <b>worrying trends</b>... they're using it to <b>buy things they don't need</b>\" ✓\n<b>ข้อ 4:</b> ผิด เรื่องบอกว่า \"<b>four per cent</b> of their income\" ไม่ใช่หนึ่งในสี่ (25%)\n\nคำตอบคือ <b>ข้อ 3</b>\n\n<b>คำศัพท์:</b> bombard = โจมตี/ระดมใส่, disposable = ใช้แล้วทิ้ง, landfill site = หลุมฝังกลบขยะ"},
+
+{n:113, type:'mc', text:"According to the passage, what does Britain mostly do with the disposable clothing?",
+  options:["They keep it in a wardrobe.","They give it to a charity shop.","They sell it in the cheaply price.","They bury it in the extending usable land."], correct:3,
+  explain:"<b>หาคำตอบ</b>\n\"Britain throws away 300,000 tons of clothing a year, <b>most of which goes into landfill sites</b>.\"\n= ส่วนใหญ่ถูกส่งไป<b>หลุมฝังกลบขยะ</b>\n\nข้อ 4 \"They bury it in ... land\" (ฝังลงในดิน) ตรงกับ landfill ✓ (แม้ภาษาในตัวเลือกจะไม่ค่อยเป็นธรรมชาติ)\n\nข้อ 1–3 ไม่มีในเนื้อเรื่อง\n\nคำตอบคือ <b>ข้อ 4</b>"},
+
+{n:114, type:'mc', pre:"<div class=\"directions-note\">For Items 114 – 115</div><div class=\"card passage-card\"><div class=\"passage-text\">These are the most unusual jobs you have never heard about! Would you want to switch to one of these?\n<b>Pet Food Tester</b>\nPets are our friends, and we have to make sure that they eat delicious and nutritious meals. Call the pet food testers! They taste pet food to evaluate the flavors and check if it's up to quality standards. Nobody deserves bad food, especially the favorite member of the family.\n<b>Water Slide Tester</b>\nA water slide tester's responsibility lies in taking multiple trips down the slide to see how much water it needs, how quickly you can reach the bottom, and how safe and fun it is. What a hard job!</div></div>",
+  text:"What is the primary responsibility of a pet food tester?",
+  options:["Designing new pet food recipes","Training pets to eat specific foods","Evaluating pet food flavors and quality","Cleaning pet food manufacturing facilities"], correct:2,
+  explain:"<b>หาคำตอบ</b>\n\"They taste pet food to <b>evaluate the flavors</b> and check if it's up to <b>quality</b> standards.\"\n= ชิมอาหารสัตว์เพื่อประเมินรสชาติและตรวจคุณภาพ\n\n<b>ข้อ 3</b> ตรงกับเนื้อเรื่อง ✓\nข้อ 1, 2, 4 ไม่มีในเนื้อเรื่อง\n\nคำตอบคือ <b>ข้อ 3</b>"},
+
+{n:115, type:'mc', text:"Which of the following statements can be implied from this passage?",
+  options:["Water slide testers only assess the length of water slides.","Pet food testers are responsible for manufacturing pet food.","The primary concern of pet food testers is the safety of pet food.","Water slide testers evaluate the safety and enjoyment of water slides."], correct:3,
+  explain:"<b>ตรวจกับเนื้อเรื่อง</b>\n<b>ข้อ 1:</b> ผิด ไม่ได้ดูแค่ความยาว (<b>only</b> สุดโต่ง) แต่ดูปริมาณน้ำ ความเร็ว ความปลอดภัย และความสนุก\n<b>ข้อ 2:</b> ผิด ผู้ทดสอบ<b>ชิม</b> ไม่ได้<b>ผลิต</b>\n<b>ข้อ 3:</b> ผิด ประเด็นหลักคือรสชาติและคุณภาพ ไม่ได้เน้นความปลอดภัย\n<b>ข้อ 4:</b> ถูก \"...and how <b>safe and fun</b> it is\" → ประเมินความปลอดภัยและความสนุก ✓\n\nคำตอบคือ <b>ข้อ 4</b>"},
+
+{n:116, type:'mc', pre:"<div class=\"directions-note\">For Item 116</div><div class=\"card passage-card\"><div class=\"passage-label\">การ์ตูน 3 ช่อง (ในข้อสอบจริงเป็นภาพ สรุปไว้ด้านล่าง)</div><div class=\"passage-text\">ตัวละครเป็นหมู 2 ตัว ใส่เสื้อเบอร์ 3 และเบอร์ 2 มีกล่องคุกกี้วางอยู่บนโต๊ะ\nช่องที่ 1: หมูเบอร์ 3 กำลังกินคุกกี้ พูดว่า \"COOKIES MAKE A BAD DAY BETTER!\"\nช่องที่ 2: หมูเบอร์ 2 ถามว่า \"DID YOU SAVE ANY FOR ME?\"\nช่องที่ 3: หมูเบอร์ 3 ตอบว่า \"SORRY YOU'RE GOING TO HAVE A BAD DAY.\"</div></div>",
+  text:"Which of the following is CORRECT?",
+  options:["Pig No.3 ate all cookies.","Pig No.3 had a bad day.","Pig No.2 ate some cookies.","Pig No.2 saved some cookies."], correct:0,
+  explain:"<b>ความหมายของการ์ตูน</b>\n• หมูเบอร์ 3 บอกว่า \"คุกกี้ทำให้วันแย่ ๆ ดีขึ้น\"\n• หมูเบอร์ 2 ถามว่า \"เก็บไว้ให้ฉันบ้างไหม\"\n• หมูเบอร์ 3 ตอบว่า \"เสียใจด้วยนะ <b>เธอกำลังจะมีวันแย่ ๆ</b>\" → หมายความว่า<b>ไม่เหลือคุกกี้เลย</b> เพราะกินหมดแล้ว (มุกตลก: ไม่มีคุกกี้ช่วยให้วันดีขึ้น)\n\n<b>ข้อ 1:</b> หมูเบอร์ 3 กินคุกกี้หมด ✓\n<b>ข้อ 2:</b> การ์ตูนไม่ได้บอกชัดว่าหมูเบอร์ 3 มีวันที่แย่ คนที่<b>กำลังจะ</b>มีวันแย่คือหมูเบอร์ 2\n<b>ข้อ 3:</b> หมูเบอร์ 2 ไม่ได้กิน\n<b>ข้อ 4:</b> หมูเบอร์ 2 เป็นคนถามว่ามีเหลือไหม ไม่ได้เก็บไว้\n\nคำตอบคือ <b>ข้อ 1</b>"},
+
+{n:117, type:'mc', pre:"<div class=\"directions-note\">For Item 117</div><div class=\"card passage-card\"><div class=\"passage-label\">การ์ตูน 2 ช่อง (ในข้อสอบจริงเป็นภาพ สรุปไว้ด้านล่าง)</div><div class=\"passage-text\">ช่องที่ 1: พ่อแม่ยืนข้างต้นคริสต์มาส มีกล่องของขวัญห่อสวยงามกองอยู่ แม่พูดว่า \"LOOK AT WHAT SANTA BROUGHT YOU, MARVIN!\" เด็กทารกชื่อมาร์วินมองของขวัญ\nช่องที่ 2: พ่อแม่ทำหน้างง พูดว่า \"I BLINKED. WHAT HAPPENED?\" ภาพแสดงกระดาษห่อของขวัญถูกฉีกกระจัดกระจายเต็มพื้น ของขวัญถูกแกะหมดแล้ว และมาร์วินนั่งเล่นของเล่นอยู่</div></div>",
+  text:"From the comic strip, which of the following is TRUE?",
+  options:["The boy was told to tear all the presents away and he did it super slow.","The boy wanted to play with his new car, so he only played with it every day.","The boy was so excited about the presents that he unwrapped everything so fast.","The boy ignored the parents and sat beside the Christmas tree to unpack one box."], correct:2,
+  explain:"<b>ความหมายของการ์ตูน</b>\nพ่อแม่แค่ \"<b>กะพริบตา</b>\" (I blinked) ของขวัญทั้งหมดก็ถูกแกะเสร็จแล้ว กระดาษห่อกระจายเต็มพื้น → มาร์วิน<b>ตื่นเต้นจนแกะของขวัญทั้งหมดอย่างรวดเร็ว</b>\n\n<b>ข้อ 1:</b> ผิด ไม่มีใครสั่งให้ฉีก และเขาทำ<b>เร็วมาก</b> ไม่ใช่ช้า\n<b>ข้อ 2:</b> ผิด การ์ตูนไม่ได้พูดถึงการเล่นทุกวัน\n<b>ข้อ 3:</b> ถูก ✓\n<b>ข้อ 4:</b> ผิด เขาแกะ<b>ทุกกล่อง</b> ไม่ใช่กล่องเดียว\n\nคำตอบคือ <b>ข้อ 3</b>"},
+
+{n:118, type:'mc', pre:"<div class=\"directions-note\">For Items 118 – 120\nDirections: Choose the underlined part that is grammatically INCORRECT.</div>",
+  text:"You <u>will</u>(1) never <u>able to</u>(2) love anybody else <u>until</u>(3) you love <u>yourself</u>(4).",
+  options:["will","able to","until","yourself"], correct:1,
+  explain:"<b>โครงสร้าง be able to + V1</b> (สามารถ)\nหลัง <b>will</b> ต้องตามด้วยกริยาช่องที่ 1 ส่วน \"able\" เป็นคำคุณศัพท์ ต้องมี <b>be</b> นำหน้า\n\n\"You will never <b>able to</b> love...\" ผิด → ที่ถูกคือ \"You will never <b>be able to</b> love...\"\n\n<b>ส่วนอื่นถูกแล้ว</b>\n(1) will → อนาคต ✓\n(3) until = จนกว่า ✓\n(4) yourself → สรรพนามสะท้อนกลับของ you ✓\n\nคำตอบคือ <b>ข้อ 2</b>"},
+
+{n:119, type:'mc', text:"Normally, people <u>recover</u>(1) quickly from the flu <u>without</u>(2) any serious illnesses, but they still need to be <u>hospitalized</u>(3). So far this year many people <u>had died</u>(4) as a result of it.",
+  options:["recover","without","hospitalized","had died"], correct:3,
+  explain:"<b>หลัก So far + Present Perfect</b>\n\"<b>So far this year</b>\" (จนถึงตอนนี้ของปีนี้) บอกช่วงเวลาจากอดีต<b>ถึงปัจจุบัน</b> → ต้องใช้ <b>Present Perfect</b>\n\n\"many people <b>had died</b>\" ผิด (Past Perfect ใช้กับเหตุการณ์ที่เกิดก่อนอีกเหตุการณ์ในอดีต)\nที่ถูกคือ \"many people <b>have died</b>\"\n\n<b>ส่วนอื่นถูกแล้ว</b>\n(1) people <b>recover</b> → ความจริงทั่วไป ประธานพหูพจน์ ✓\n(2) <b>without</b> + คำนาม ✓\n(3) need to be <b>hospitalized</b> → passive ✓\n\nคำตอบคือ <b>ข้อ 4</b>"},
+
+{n:120, type:'mc', text:"Sam and Kylie <u>have completed</u>(1) their project yesterday <u>and</u>(2) they <u>have already received</u>(3) positive feedback from <u>their</u>(4) supervisor.",
+  options:["have completed","and","have already received","their"], correct:0,
+  explain:"<b>Present Perfect ใช้กับคำบอกเวลาในอดีตที่ชัดเจนไม่ได้</b>\nมีคำว่า <b>yesterday</b> → ต้องใช้ <b>Past Simple</b>\n\n\"Sam and Kylie <b>have completed</b> their project yesterday\" ผิด → ที่ถูกคือ \"Sam and Kylie <b>completed</b> their project yesterday\"\n\n<b>ส่วนอื่นถูกแล้ว</b>\n(2) and เชื่อมสองประโยค ✓\n(3) have <b>already</b> received → Present Perfect กับ already (ได้รับแล้ว ผลยังอยู่) ✓\n(4) <b>their</b> supervisor → ของ Sam และ Kylie (พหูพจน์) ✓\n\nคำตอบคือ <b>ข้อ 1</b>\n\n<b>จำไว้:</b> yesterday, last week, ago, in 2020 → Past Simple เท่านั้น"}
+];
